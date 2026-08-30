@@ -3,3 +3,12 @@
 .RData
 .Ruserdata
 .DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# App output artifacts
+重複資料夾/
+duplicate_log_*.csv

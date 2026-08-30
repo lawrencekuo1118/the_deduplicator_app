@@ -1,0 +1,4 @@
+{
+  "name": "The Deduplicator App",
+  "install": "bash .cursor/install.sh"
+}
