@@ -1,0 +1,4 @@
+{
+  "name": "The Deduplicator App",
+  "install": "pip3 install --break-system-packages -r requirements.txt"
+}
